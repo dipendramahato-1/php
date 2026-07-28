@@ -1,0 +1,2 @@
+PHP is a server side scripting language
+Java is an OOP language.
